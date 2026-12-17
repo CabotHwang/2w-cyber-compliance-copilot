@@ -1,0 +1,141 @@
+supplier: "ExampleCo 2W Components"
+entries:
+  - id: A01
+    topic: "ISMS / TISAX"
+    statement: "ExampleCo holds a TISAX label (assessment level AL2, scope: development sites)"
+    evidence: "TISAX scope ID DEMO-TSX-001"
+    valid_until: "2027-09-30"
+    disposition: "Yes"
+
+  - id: A02
+    topic: "ISMS"
+    statement: "ISO/IEC 27001 certificate for development and IT operations"
+    evidence: "cert DEMO-27001-001"
+    valid_until: "2026-11-30"
+    disposition: "Yes"
+
+  - id: A03
+    topic: "Product CSMS"
+    statement: "Organisation-level cybersecurity management for product development, audited against ISO/SAE 21434"
+    evidence: "cert DEMO-21434-001"
+    valid_until: "2028-03-31"
+    disposition: "Yes"
+
+  - id: A04
+    topic: "Roles"
+    statement: "A product cybersecurity officer and a cybersecurity board own policy and escalation"
+    evidence: "policy doc POL-CS-01"
+    valid_until: null
+    disposition: "Yes"
+
+  - id: A05
+    topic: "Risk assessment"
+    statement: "TARA performed per product item at concept phase, updated at each change"
+    evidence: "process doc PRC-TARA-02"
+    valid_until: null
+    disposition: "Yes"
+
+  - id: A06
+    topic: "Risk treatment"
+    statement: "Risks rated and treated per a defined matrix; residual risk accepted by the board"
+    evidence: "PRC-TARA-02"
+    valid_until: null
+    disposition: "Yes"
+
+  - id: A07
+    topic: "Secure development"
+    statement: "Secure coding guideline, code review and static analysis on every release"
+    evidence: "PRC-SDL-03"
+    valid_until: null
+    disposition: "Yes"
+
+  - id: A08
+    topic: "Testing"
+    statement: "Fuzzing and penetration testing before each production release"
+    evidence: "report PT-2023-05"
+    valid_until: "2025-12-31"
+    disposition: "Yes"
+
+  - id: A09
+    topic: "Vulnerability monitoring"
+    statement: "PSIRT monitors public sources and supplier notices for delivered products"
+    evidence: "PRC-PSIRT-04"
+    valid_until: null
+    disposition: "Yes"
+
+  - id: A10
+    topic: "Customer notification"
+    statement: "Customers notified of a confirmed vulnerability affecting their product within 72 hours of confirmation"
+    evidence: "PRC-PSIRT-04 §3"
+    valid_until: null
+    disposition: "Yes"
+
+  - id: A11
+    topic: "Support period"
+    statement: "Security support for at least 10 years after end of production, unless agreed otherwise per project"
+    evidence: "PRC-PSIRT-04 §5"
+    valid_until: null
+    disposition: "Yes"
+
+  - id: A12
+    topic: "Incident response"
+    statement: "Incident response plan with defined roles; exercised yearly"
+    evidence: "PRC-IR-05"
+    valid_until: null
+    disposition: "Yes"
+
+  - id: A13
+    topic: "Software updates"
+    statement: "Software releases signed; update packages verified before installation"
+    evidence: "PRC-SUMS-06"
+    valid_until: null
+    disposition: "Yes"
+
+  - id: A14
+    topic: "SBOM"
+    statement: "SBOM in SPDX format provided on request for delivered software"
+    evidence: "PRC-SBOM-07"
+    valid_until: null
+    disposition: "Partial"
+
+  - id: A15
+    topic: "Supplier management"
+    statement: "ExampleCo's own sub-suppliers sign cybersecurity requirements and are reviewed yearly"
+    evidence: "PRC-SUP-08"
+    valid_until: null
+    disposition: "Yes"
+
+  - id: A16
+    topic: "Data for analysis"
+    statement: "Logs from development and test available to customers to support attack analysis, per contract"
+    evidence: "PRC-IR-05 §4"
+    valid_until: null
+    disposition: "Yes"
+
+  - id: A17
+    topic: "Training"
+    statement: "Annual cybersecurity training for all development staff"
+    evidence: "HR-TRN-09"
+    valid_until: null
+    disposition: "Yes"
+
+  - id: A18
+    topic: "Regulatory role"
+    statement: "As a component supplier, ExampleCo does not hold a UN R155 CSMS Certificate of Compliance; it supports the vehicle manufacturer's CSMS through its cybersecurity processes and a cybersecurity interface agreement"
+    evidence: null
+    valid_until: null
+    disposition: "Not applicable"
+
+  - id: A19
+    topic: "Interface agreement"
+    statement: "Responsibility split for each project is set in a cybersecurity interface agreement (CIA) agreed with the customer"
+    evidence: "template CIA-TPL-10"
+    valid_until: null
+    disposition: "Escalate"
+
+  - id: A20
+    topic: "Hardware security"
+    statement: "Hardware security features (e.g. secure boot, HSM) are product-specific; availability per product is confirmed per project"
+    evidence: null
+    valid_until: null
+    disposition: "Escalate"

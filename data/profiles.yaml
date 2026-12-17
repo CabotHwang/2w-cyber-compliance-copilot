@@ -1,0 +1,133 @@
+profiles:
+  - id: P01
+    description: "EU, road motorcycle EU:L3e-A3, ABS ECU, new type approval 2028-03"
+    jurisdiction: EU
+    category: "EU:L3e-A3"
+    first_approval_date: "2028-03-01"
+    has_ecu: true
+    connected: false
+    designed_to_pedal: false
+    aux_electric: false
+    use: road
+    spare_part: false
+
+  - id: P02
+    description: "EU, road motorcycle EU:L3e-A2, existing type still registered in 2028"
+    jurisdiction: EU
+    category: "EU:L3e-A2"
+    first_approval_date: "2022-04-01"
+    market_date: "2028-06-01"
+    has_ecu: true
+    connected: false
+    designed_to_pedal: false
+    aux_electric: false
+    use: road
+    spare_part: false
+
+  - id: P03
+    description: "EU, heavy all-terrain quad EU:L7e-B1, connected instrument cluster, new type 2028"
+    jurisdiction: EU
+    category: "EU:L7e-B1"
+    first_approval_date: "2028-06-01"
+    has_ecu: true
+    connected: true
+    designed_to_pedal: false
+    aux_electric: false
+    use: offroad
+    spare_part: false
+
+  - id: P04
+    description: "EU, competition-only motocross bike, connected data-logger module"
+    jurisdiction: EU
+    category: "EU:COMPETITION"
+    first_approval_date: "2028-06-01"
+    has_ecu: true
+    connected: true
+    designed_to_pedal: false
+    aux_electric: false
+    use: competition
+    spare_part: false
+
+  - id: P05
+    description: "EU, EU:L1e-A powered cycle designed to pedal"
+    jurisdiction: EU
+    category: "EU:L1e-A"
+    first_approval_date: "2028-06-01"
+    has_ecu: true
+    connected: true
+    designed_to_pedal: true
+    aux_electric: true
+    use: road
+    spare_part: false
+
+  - id: P06
+    description: "EU, pedal-assist drive <=250 W, cut-off 25 km/h"
+    jurisdiction: EU
+    category: "EU:EPAC_250W"
+    first_approval_date: "2028-06-01"
+    has_ecu: true
+    connected: true
+    designed_to_pedal: true
+    aux_electric: true
+    use: road
+    spare_part: false
+
+  - id: P07
+    description: "EU, identical replacement ECU sold as spare part for P01"
+    jurisdiction: EU
+    category: "EU:L3e-A3"
+    first_approval_date: "2028-03-01"
+    has_ecu: true
+    connected: false
+    designed_to_pedal: false
+    aux_electric: false
+    use: road
+    spare_part: true
+
+  - id: P08
+    description: "Japan, JP:二輪自動車 (250 cc), new type 2030"
+    jurisdiction: JP
+    category: "JP:二輪自動車"
+    first_approval_date: "2030-01-01"
+    has_ecu: true
+    connected: false
+    designed_to_pedal: false
+    aux_electric: false
+    use: road
+    spare_part: false
+
+  - id: P09
+    description: "Japan, JP:原動機付自転車"
+    jurisdiction: JP
+    category: "JP:原動機付自転車"
+    first_approval_date: "2030-01-01"
+    has_ecu: true
+    connected: false
+    designed_to_pedal: false
+    aux_electric: false
+    use: road
+    spare_part: false
+
+  - id: P10
+    description: "India, motorcycle"
+    jurisdiction: IN
+    category: "IN:L"
+    first_approval_date: "2027-01-01"
+    has_ecu: true
+    connected: false
+    designed_to_pedal: false
+    aux_electric: false
+    use: road
+    spare_part: false
+
+  - id: P11
+    description: "EU, speed pedelec EU:L1e-B designed to pedal, electric, 45 km/h, new type 2028"
+    jurisdiction: EU
+    category: "EU:L1e-B"
+    first_approval_date: "2028-06-01"
+    has_ecu: true
+    connected: true
+    designed_to_pedal: true
+    aux_electric: true
+    use: road
+    spare_part: false

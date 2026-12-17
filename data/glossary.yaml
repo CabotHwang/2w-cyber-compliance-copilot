@@ -1,0 +1,26 @@
+ja_to_en:
+  製品: product
+  サイバーセキュリティ: cybersecurity
+  管理体制: management system
+  運用: operate
+  証跡: evidence
+  量産終了: end of production
+  年間: years
+  脆弱性: vulnerability
+  対応: support
+  継続: security support
+  リスク: risk assessment
+  脅威: risk assessment
+  試験: testing
+  ソフトウェア: software
+  更新: software updates
+  委託先: sub-suppliers
+  通知: notification
+  インシデント: incident response
+
+en_synonyms:
+  information security management system: isms
+  cybersecurity management system: csms policy officer board
+  software bill of materials: sbom
+  certified: certificate
+  vulnerability handling: psirt notification

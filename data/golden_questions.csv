@@ -1,0 +1,17 @@
+question_no,expected_disposition,expected_entries
+Q01,Yes,A01
+Q02,Evidence expired,A02
+Q03,Yes,A03;A04
+Q04,Yes,A05;A06
+Q05,Yes,A09
+Q06,Yes,A10
+Q07,Partial,A14
+Q08,Evidence expired,A08
+Q09,Yes,A09;A10
+Q10,Yes,A03;A04
+Q11,Yes (with project caveat),A11
+Q12,Yes,A15
+Q13,Not applicable,A18
+Q14,Escalate,A20
+Q15,Escalate,A19
+Q16,Abstain,

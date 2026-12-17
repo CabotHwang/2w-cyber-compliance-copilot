@@ -1,0 +1,20 @@
+profile_id,regime,expected_result,expected_from,expected_rows
+P01,UN R155 route,applies,2027-12-11,R01;R02;R05
+P01,CRA,does_not_apply,,R07
+P02,UN R155 route,applies,2029-06-11,R01;R02;R06
+P02,CRA,does_not_apply,,R07
+P03,UN R155 route,applies,2027-12-11,R01;R02;R05;R11
+P03,CRA,does_not_apply,,R07
+P04,UN R155 route,does_not_apply,,R11
+P04,CRA,needs_expert_review,,R08;R11
+P05,UN R155 route,does_not_apply,,R05
+P05,CRA,applies,2027-12-11,R07;R08;R09
+P06,UN R155 route,does_not_apply,,R11
+P06,CRA,applies,2027-12-11,R08;R09;R16
+P07,UN R155 route,does_not_apply,,R01
+P07,CRA,does_not_apply,,R10
+P08,JP 保安基準,applies,2029-07-01,R12
+P09,JP 保安基準,needs_expert_review,,R17
+P10,IN AIS-189,monitor,,R14
+P11,UN R155 route,does_not_apply,,R05
+P11,CRA,applies,2027-12-11,R07;R08;R09
